@@ -11,6 +11,11 @@
   document.addEventListener('click',function(e){if(!e.target.closest('.menu'))document.querySelectorAll('.menu>li.aberto').forEach(function(x){x.classList.remove('aberto')})});
   document.addEventListener('keydown',function(e){if(e.key==='Escape')document.querySelectorAll('.menu>li.aberto').forEach(function(x){x.classList.remove('aberto')})});
 
+  // Corrige o ID do segundo vídeo na notícia de realidade virtual.
+  document.querySelectorAll('iframe[src*="2ifDUiOcBTk"]').forEach(function(iframe){
+    iframe.src=iframe.src.replace('2ifDUiOcBTk','2ifFUiOcBTk');
+  });
+
   // busca em todo o site (índice em busca.js)
   function norm(s){return (s||'').toLowerCase().normalize('NFD').replace(/[̀-ͯ]/g,'')}
   document.querySelectorAll('[data-busca]').forEach(function(inp){
