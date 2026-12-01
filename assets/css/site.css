@@ -293,7 +293,6 @@ figure.solo img{max-height:560px;width:auto;max-width:100%}
 .marcos b{font-size:1.2rem}
 .marcos span{font-size:.86rem}
 @media (max-width:760px){.marcos{grid-auto-columns:72%}}
-figure.solo img{max-height:360px}
 .cat-pub{margin:2em 0 .6em;padding-bottom:6px;border-bottom:2px solid #DDE5DF;color:#32572E}
 .embed-pod{margin:1em 0;max-width:640px}
 .embed-pod iframe{width:100%;height:161px;border:0;border-radius:12px}
@@ -392,3 +391,14 @@ figure.solo img{max-height:360px}
 .dr-fin span{font-size:.8rem;font-weight:700;letter-spacing:.08em;text-transform:uppercase;color:#5D6F62}
 .dr-fin img{height:56px;width:auto}
 @media (max-width:900px){.dr-duas,.dr-par,.dr-produtos{grid-template-columns:1fr}.dr-quatro{grid-template-columns:1fr 1fr}}
+
+/* figuras de páginas institucionais: sem corte, tamanho natural */
+figure.solo{text-align:center;margin:1.4em 0}
+figure.solo img{max-height:620px;width:auto;max-width:min(100%,820px);border-radius:10px;display:inline-block}
+.conteudo .galeria{grid-template-columns:repeat(auto-fill,minmax(240px,1fr));gap:16px;align-items:start}
+.conteudo .galeria a,.conteudo .galeria div{border:1px solid var(--linha);background:#fff}
+.conteudo .galeria img{aspect-ratio:auto;height:auto;max-height:520px;object-fit:contain}
+.noticia .galeria img{aspect-ratio:4/3;height:100%;object-fit:cover}
+p.rotulo{font-size:.78rem;font-weight:700;letter-spacing:.07em;text-transform:uppercase;color:#5D6F62;margin:1.4em 0 .2em}
+p.rotulo + p{margin-top:0}
+.conteudo h4.sub{font-size:1.02rem;margin:1.6em 0 .5em;color:#16301F}
