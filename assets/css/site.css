@@ -414,3 +414,13 @@ p.rotulo + p{margin-top:0}
 @media (max-width:900px){.dr-voos{grid-template-columns:1fr}.dr-produtos{grid-template-columns:1fr 1fr}}
 @media (max-width:560px){.dr-produtos{grid-template-columns:1fr}}
 .dr-voos .rotulo{font-size:1rem;text-transform:none;letter-spacing:0;font-weight:400;color:inherit;margin-top:0}.dr-fig.prod img{height:auto;max-height:240px}
+/* fotos do Anderson Kassner Filho */
+.cabeca .credito{position:absolute;right:14px;bottom:8px;font-size:.7rem;color:rgba(255,255,255,.75);letter-spacing:.02em}
+.cabeca{background-position:center 40%}
+.fito-foto{float:right;width:min(44%,380px);margin:.3em 0 1em 1.6em}
+.fito-foto img{width:100%;aspect-ratio:3/2;object-fit:cover;border-radius:10px;display:block}
+.fito-foto figcaption{font-size:.8rem;color:#5D6F62;margin-top:6px;line-height:1.35}
+.conteudo h4.sub{clear:both}
+@media (max-width:700px){.fito-foto{float:none;width:100%;margin:.6em 0 1em}}
+.fito-foto{float:none;width:100%;margin:.4em 0 1em}
+.fito-foto img{aspect-ratio:21/8}
