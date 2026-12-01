@@ -402,3 +402,15 @@ figure.solo img{max-height:620px;width:auto;max-width:min(100%,820px);border-rad
 p.rotulo{font-size:.78rem;font-weight:700;letter-spacing:.07em;text-transform:uppercase;color:#5D6F62;margin:1.4em 0 .2em}
 p.rotulo + p{margin-top:0}
 .conteudo h4.sub{font-size:1.02rem;margin:1.6em 0 .5em;color:#16301F}
+/* drone, 2ª versão (inspirada no layout original) */
+.dr-voos{display:grid;grid-template-columns:1fr 1.15fr 1.15fr;gap:26px;align-items:start;margin:1.2em 0 1.6em}
+.dr-voos p{margin:0 0 .8em}
+.dr-fig figcaption{font-style:italic}
+.dr-quatro.faixa-verde{background:#2E7D4F;border-radius:14px;padding:22px 20px 16px;gap:20px}
+.dr-quatro.faixa-verde .dr-fig img{border-radius:6px}
+.dr-quatro.faixa-verde figcaption{color:#fff;text-align:center;font-size:.9rem}
+.dr-produtos{grid-template-columns:repeat(3,1fr);gap:28px 22px}
+.dr-fig.prod img{aspect-ratio:auto;height:210px;object-fit:contain;border:0;padding:0;background:none}
+@media (max-width:900px){.dr-voos{grid-template-columns:1fr}.dr-produtos{grid-template-columns:1fr 1fr}}
+@media (max-width:560px){.dr-produtos{grid-template-columns:1fr}}
+.dr-voos .rotulo{font-size:1rem;text-transform:none;letter-spacing:0;font-weight:400;color:inherit;margin-top:0}.dr-fig.prod img{height:auto;max-height:240px}
