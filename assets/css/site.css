@@ -434,3 +434,12 @@ p.rotulo + p{margin-top:0}
 /* logos sem distorção: altura máxima em vez de fixa */
 .parc-linha.l2 > a img,.parc-linha.l2 > span img{height:auto;max-height:110px;max-width:280px}
 @media (max-width:760px){.parc-linha.l2 > a img,.parc-linha.l2 > span img{max-height:64px;max-width:200px}}
+/* destaque da Plataforma de Mapas (Mapeamento) */
+.destaque-mapas{display:flex;align-items:center;justify-content:space-between;gap:18px 28px;flex-wrap:wrap;background:#2F5D3A;color:#fff;border-radius:14px;padding:20px 24px;margin:6px 0 26px}
+.destaque-mapas h2{color:#fff;margin:0 0 4px;font-size:1.3rem}
+.destaque-mapas p{margin:0;color:#E4EEE6;max-width:52ch}
+.destaque-mapas .botoes{display:flex;gap:10px;flex-wrap:wrap}
+.destaque-mapas .botoes a{display:inline-block;padding:10px 18px;border-radius:999px;font-weight:700;text-decoration:none;white-space:nowrap}
+.destaque-mapas .botoes a.prim{background:#fff;color:#2F5D3A}
+.destaque-mapas .botoes a.sec{border:2px solid #fff;color:#fff}
+.destaque-mapas .botoes a:hover{opacity:.88}
