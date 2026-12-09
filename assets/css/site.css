@@ -443,3 +443,24 @@ p.rotulo + p{margin-top:0}
 .destaque-mapas .botoes a.prim{background:#fff;color:#2F5D3A}
 .destaque-mapas .botoes a.sec{border:2px solid #fff;color:#fff}
 .destaque-mapas .botoes a:hover{opacity:.88}
+/* Oportunidades de bolsas: aviso e editais encerrados */
+.aviso-vagas{background:#2F5D3A;color:#fff;border-radius:14px;padding:20px 24px;margin:4px 0 30px}
+.aviso-vagas h2{color:#fff;margin:0 0 6px;font-size:1.3rem}
+.aviso-vagas p{margin:0;color:#E4EEE6}
+.aviso-vagas a{color:#fff}
+.grupo-vagas{margin:28px 0 10px;font-size:1.1rem}
+details.edital{border:1px solid #DCE5DC;border-radius:12px;background:#fff;margin:0 0 12px}
+details.edital>summary{cursor:pointer;list-style:none;padding:14px 18px;display:flex;gap:10px;align-items:center;justify-content:space-between;font-weight:700}
+details.edital>summary::-webkit-details-marker{display:none}
+details.edital>summary::after{content:"+";font-size:1.3rem;color:#2F5D3A;margin-left:6px}
+details.edital[open]>summary::after{content:"–"}
+details.edital>summary .tit{flex:1}
+details.edital .status{font-size:.78rem;font-weight:700;background:#ECEFEC;color:#555;border-radius:999px;padding:3px 10px;white-space:nowrap}
+details.edital .corpo{padding:0 18px 16px}
+/* Eventos: lista do topo em cartões */
+.ev-cards{display:grid;grid-template-columns:repeat(auto-fill,minmax(230px,1fr));gap:12px;margin:14px 0 34px}
+.ev-card{display:flex;flex-direction:column;gap:6px;background:#fff;border:1px solid #DCE5DC;border-radius:12px;padding:14px 16px;text-decoration:none;color:inherit;transition:box-shadow .15s,transform .15s}
+.ev-card:hover{box-shadow:0 4px 14px rgba(0,0,0,.08);transform:translateY(-1px)}
+.ev-card .data{align-self:flex-start;font-size:.78rem;font-weight:700;color:#fff;background:#2F5D3A;border-radius:999px;padding:3px 10px}
+.ev-card .nome{font-weight:700;line-height:1.3}
+.ev-card .local{font-size:.88rem;color:#5b665d}
