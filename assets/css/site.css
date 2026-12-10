@@ -466,27 +466,9 @@ details.edital .corpo{padding:0 18px 16px}
 .ev-card .local{font-size:.88rem;color:#5b665d}
 /* Grade Publicacoes - Cartilhas */
 /* Cartilhas: quatro colunas */
-#cartilhas .grade-capas {
-    display: grid;
-    grid-template-columns: repeat(4, minmax(0, 1fr));
-    gap: 18px;
-    width: 100%;
-}
-
-@media (max-width: 760px) {
-    #cartilhas .grade-capas {
-        grid-template-columns: repeat(2, minmax(0, 1fr));
-    }
-}
-/* Cartilhas: exibir títulos completos */
-#cartilhas .capa-card b {
-    display: block;
-    white-space: normal;
-    overflow: visible;
-    height: auto;
-    max-height: none;
-    line-height: 1.35;
-    overflow-wrap: break-word;
-}
-/* Cartilhas: evitar corte dos títulos e links */
-#cartilhas .capa-card .links {display:block !important;height:auto !important;max-height:none !important;overflow:visible !important;white-space:normal !important;} #cartilhas .capa-card .links a {display:block !important;height:auto !important;max-height:none !important;overflow:visible !important;white-space:normal !important;text-overflow:unset !important;overflow-wrap:anywhere !important;line-height:1.4 !important;}
+#cartilhas .grade-capas {display: grid;grid-template-columns: repeat(4, minmax(0, 1fr));gap: 18px;width: 100%;}
+@media (max-width: 760px) {#cartilhas .grade-capas {grid-template-columns: repeat(2, minmax(0, 1fr));}}
+/* Cartilhas: corrigir largura e quebra dos títulos */
+#cartilhas .capa-card .links {display:block !important;width:100% !important;min-width:0 !important;height:auto !important;max-height:none !important;overflow:visible !important;margin:10px 0 !important;padding:0 !important;}
+#cartilhas .capa-card .links a {display:flex !important;width:100% !important;min-width:0 !important;box-sizing:border-box !important;justify-content:space-between !important;align-items:flex-start !important;gap:6px !important;height:auto !important;min-height:48px !important;max-height:none !important;padding:10px !important;white-space:normal !important;overflow:visible !important;text-overflow:unset !important;overflow-wrap:anywhere !important;line-height:1.4 !important;}
+#cartilhas .capa-card .links a::after {flex-shrink:0 !important;}
