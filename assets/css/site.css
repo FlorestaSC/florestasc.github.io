@@ -488,3 +488,5 @@ details.edital .corpo{padding:0 18px 16px}
     line-height: 1.35;
     overflow-wrap: break-word;
 }
+/* Cartilhas: evitar corte dos títulos e links */
+#cartilhas .capa-card .links {height: auto;max-height: none;overflow: visible;white-space: normal;} #cartilhas .capa-card .links a {display: block;height: auto;max-height: none;overflow: visible;white-space: normal;text-overflow: clip;overflow-wrap: break-word;line-height: 1.4;}
