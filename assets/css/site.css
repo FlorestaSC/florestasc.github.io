@@ -464,41 +464,24 @@ details.edital .corpo{padding:0 18px 16px}
 .ev-card .data{align-self:flex-start;font-size:.78rem;font-weight:700;color:#fff;background:#2F5D3A;border-radius:999px;padding:3px 10px}
 .ev-card .nome{font-weight:700;line-height:1.3}
 .ev-card .local{font-size:.88rem;color:#5b665d}
-
-/* Grade das cartilhas - FlorestaSC */
-#cartilhas .grade-cartilhas {
-    display: grid !important;
-    grid-template-columns: repeat(4, minmax(0, 1fr)) !important;
-    gap: 25px !important;
+#cartilhas .grade-cartilhas figure.solo img {
+    display: block;
     width: 100%;
-    margin-top: 25px;
-    align-items: start;
+    height: 190px;
+    max-height: 190px;
+    max-width: 100%;
+    object-fit: contain;
 }
 
-#cartilhas .grade-cartilhas > .card-item {
-    display: block !important;
-    width: 100% !important;
-    max-width: none !important;
-    min-width: 0 !important;
-    margin: 0 !important;
-}
-
-#cartilhas .grade-cartilhas .solo {
-    width: 100%;
-    margin: 0 0 10px 0;
-}
-
-#cartilhas .grade-cartilhas .solo img {
-    display: block !important;
-    width: 100% !important;
-    height: 220px !important;
-    max-width: 100% !important;
-    object-fit: contain !important;
+#cartilhas .grade-cartilhas p,
+#cartilhas .grade-cartilhas .links {
+    font-size: 0.85rem;
 }
 
 /* Tablets e celulares */
 @media (max-width: 768px) {
     #cartilhas .grade-cartilhas {
-        grid-template-columns: repeat(2, minmax(0, 1fr)) !important;
+        grid-template-columns: repeat(2, minmax(0, 1fr));
     }
 }
+
