@@ -144,6 +144,7 @@ a.dado:hover{border-color:var(--marca);box-shadow:var(--sombra);color:var(--tint
 .lateral a:hover{background:var(--papel)}
 .lateral a[aria-current=page]{background:var(--broto);color:var(--mata);font-weight:600}
 .lateral .n2{padding-left:22px;font-size:.88rem}
+.lateral .n3 { padding-left: 22px; font-size: .88rem; font-weight: 700;}
 .conteudo p,.conteudo li{color:#24342A}
 .conteudo ul{padding-left:1.2em}
 .conteudo li{margin:.3em 0}
