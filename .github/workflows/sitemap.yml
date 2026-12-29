@@ -1,0 +1,23 @@
+# Atualiza sitemap.xml e robots.txt sempre que o site muda (script em scripts/gera_sitemap.py)
+name: Atualizar sitemap
+on:
+  push:
+    branches: [main]
+    paths: ['**.html', 'scripts/gera_sitemap.py']
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  sitemap:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+      - run: python3 scripts/gera_sitemap.py .
+      - name: Salvar se mudou
+        run: |
+          git config user.name "FlorestaSC"
+          git config user.email "FlorestaSC@users.noreply.github.com"
+          git add sitemap.xml robots.txt '*.html'
+          git diff --cached --quiet || (git commit -m "Atualiza sitemap.xml" && git push)
