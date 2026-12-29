@@ -16,7 +16,7 @@ from xml.sax.saxutils import escape
 BASE = 'https://floresta.sc.gov.br/'
 ANTIGO = 'https://florestasc-furb.github.io/'
 LANGS = {'pt': '', 'en': 'en/', 'es': 'es/'}
-FORA = re.compile(r'(^404\.html$|teste|test|rascunho|draft|tmp|placeholder)', re.I)
+FORA = re.compile(r'(^404\.html$|^google[0-9a-f]+\.html$|teste|test|rascunho|draft|tmp|placeholder)', re.I)
 
 raiz = os.path.abspath(sys.argv[1] if len(sys.argv) > 1 else '.')
 
