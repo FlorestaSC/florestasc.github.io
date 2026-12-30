@@ -9,6 +9,7 @@ Uso: python3 gera_sitemap.py [pasta_do_site]   (padrão: pasta atual)
 - Cada página traz as versões nos outros idiomas (hreflang pt, en, es e x-default = português).
 - Também corrige, no <head> das páginas, os links de idioma (rel="alternate") que ainda apontam
   para o endereço antigo (florestasc-furb.github.io), para que fiquem iguais ao sitemap.
+- Põe em cada página o <link rel="canonical"> com o endereço principal dela.
 """
 import os, re, sys, subprocess, datetime
 from xml.sax.saxutils import escape
@@ -89,6 +90,13 @@ for l, p in LANGS.items():
         c = os.path.join(raiz, p, nome)
         t = open(c, encoding='utf-8').read()
         t2 = re.sub(r'(<link rel="alternate" hreflang="[a-z-]+" href=")' + re.escape(ANTIGO), r'\1' + BASE, t)
+        # endereço principal (canonical) de cada página, sem index.html nem ?v=
+        can = f'<link rel="canonical" href="{url(l, nome)}">'
+        if 'rel="canonical"' in t2:
+            t2 = re.sub(r'<link rel="canonical"[^>]*>', can, t2, count=1)
+        else:
+            t2 = re.sub(r'(<link rel="alternate" hreflang=)', can + r'\1', t2, count=1) if 'hreflang=' in t2 \
+                 else t2.replace('</head>', can + '\n</head>', 1)
         t2 = t2.replace(BASE + 'index.html"', BASE + '"').replace(BASE + 'en/index.html"', BASE + 'en/"') \
                .replace(BASE + 'es/index.html"', BASE + 'es/"')
         if t2 != t:
@@ -96,6 +104,6 @@ for l, p in LANGS.items():
             corrigidas += 1
 
 print(f'sitemap.xml: {total} endereços ({", ".join(f"{l}: {len(v)}" for l, v in por_lang.items())})')
-print(f'robots.txt: ok · páginas com links de idioma corrigidos: {corrigidas}')
+print(f'robots.txt: ok · páginas com cabeçalho atualizado (idioma/canonical): {corrigidas}')
 for a in avisos:
     print('AVISO', a)
